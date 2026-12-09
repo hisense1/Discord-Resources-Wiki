@@ -22,6 +22,10 @@ https://nohello.net/ | Don't just say hello 2.0 <br/>
 https://dontasktoask.com/ | Don't ask to ask   <br/>
 https://xyproblem.info/ | The XY Problem <br/>
 https://ur-not.pro/ | You're not pro  <br/>
+https://trillionaires.site/ | The Rich List   <br/>
+
+## Links your Future Self will thank you for visiting
+https://trillionaires.site/ | The Rich List  <br/>
 
 
 
